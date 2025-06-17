@@ -11,3 +11,4 @@ Sizes of svg icons:
 - tear-drop.svg is 200x200
 - check-mark.svg is 128x128
 - x-mark.svg is 128x128
+- left-arrow.svg is 128x128
