@@ -12,3 +12,6 @@ Sizes of svg icons:
 - check-mark.svg is 128x128
 - x-mark.svg is 128x128
 - left-arrow.svg is 128x128
+- person-silhouette.svg is 128x128
+- musical-note.svg is 128x128
+- vinyl-disk.svg is 128x128
