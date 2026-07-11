@@ -1,0 +1,11 @@
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg" style="border: 1px solid black;">
+    <circle r="16" cx="32" cy="64"/>
+    <circle r="16" cx="96" cy="96"/>
+
+    <path d="
+        M 43 64
+        v -48
+        l 64 32
+        v 48
+    " stroke="black" stroke-linejoin="round" stroke-width="10" fill="none"/>    
+</svg>

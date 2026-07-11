@@ -1,0 +1,9 @@
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg">
+    <circle r="24" cx="64" cy="50"/>
+
+    <path d="
+        M 0 128
+        A 64 50 0 0 1 128 128
+        Z
+    "/>
+</svg>
