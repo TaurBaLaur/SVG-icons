@@ -7,13 +7,321 @@
     <style>
         *{
             color: white;
+            font-family: Arial;
         }
+
         body{
             background-color: black;
+        }
+
+        button{
+            cursor: pointer;
+        }
+
+        nav{
+            display: flex;
+            overflow: scroll;
+            gap: 10px;
+            margin: 20px;
+            scrollbar-width: none;
+        }
+
+        .tag-button{
+            padding: 0.5rem 1rem;
+            background-color: darkslategray;
+            border: none;
+            font-size: 1.25rem;
+            line-height: 1.5;
+            border-radius: 3rem;
+        }
+
+        .tag-button:hover,.tag-button:focus-visible{
+            background-color: darkgray;
+            outline: none;
+        }
+
+        .tag-button:active{
+            background-color: lightgray;
+        }
+
+        .current-tag{
+            background-color: gray;
+            border: 2px solid white;
+        }
+
+        main{
+            display:grid;
+            grid-template-columns: repeat(auto-fill,minmax(10rem,1fr));
+            gap: 20px;
+            margin: 20px;
+        }
+
+        .icon{
+            background-color: white;
+            background-size: contain;
+            background-repeat: no-repeat;
+            aspect-ratio: 1/1;
+            cursor: pointer;
+            background-position: bottom;
+            border: none;
+            padding: 0;
+        }
+
+        .icon:focus-visible{
+            outline: 2px solid white;
+            outline-offset: 2px;
+            border-radius: 0;
+        }
+
+        main:hover>.icon:focus-visible{
+            outline: none;
+        }
+
+        main:hover>.icon:hover{
+            outline: 2px solid white;
+            outline-offset: 2px;
+        }
+
+        #pop{
+            position: fixed;
+            inset: 0;
+            backdrop-filter: blur(10px);
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hidden{
+            display: none;
+        }
+
+        .show{
+            display: flex;
+        }
+
+        body:has(#pop.show){
+            overflow: hidden;
+        }
+
+        #popup-content{
+            width: min(calc(2 * 90dvh), 90dvw);
+            aspect-ratio: 2 / 1;
+            display: flex;
+            background-color: #2f2f2f;
+            max-width: 100rem;
+            max-height: 50rem;
+            position: relative;
+
+            @media(width<40rem){
+                height: min(calc(2 * 90dvw), 90dvh);
+                width: auto;
+                aspect-ratio: 1 / 2;
+                flex-direction: column;
+            }
+        }
+
+        #icon-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex: 1;
+        }
+
+        #big-icon{
+            width: 90%;
+            background-color: white;
+        }
+
+        #data-container{
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.25rem;
+        }
+
+        #data{
+            width: 90%;
+            height: 90%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        #icon-tags{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        a{
+            text-decoration: none;
+            background-color: #2a25a5;
+            font-size: 1.25rem;
+            line-height: 1;
+            padding: 1em 0;
+            border-radius: 5px;
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+        }
+
+        a:hover,a:focus-visible{
+            outline: none;
+            background-color: #2838ff;
+        }
+
+        a:active{
+            background-color: #555fff;
+        }
+
+        #close-button{
+            position: absolute;
+            right: 0;
+            top: 0;
+            border: none;
+            padding: 0;
+            background-image: url('x-mark-sharp.svg');
+            background-repeat: no-repeat;
+            background-size: contain;
+            width: 5%;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background-color: #d00000;
+
+            @media(width<40rem){
+                width: 10%;
+            }
+        }
+
+        #close-button:hover,#close-button:focus-visible{
+            outline: none;
+            background-color: red;
+        }
+
+        #close-button:active{
+            background-color: #ff5050;
         }
     </style>
 </head>
 <body>
     <h1>Icons for you 2 use</h1>
+
+    <nav id="tags">
+        <button class="tag-button">all</button>
+        <button class="tag-button">nature</button>
+        <button class="tag-button">animal</button>
+        <button class="tag-button">bear</button>
+        <button class="tag-button">colorful</button>
+        <button class="tag-button">symbol</button>
+        <button class="tag-button">music</button>
+        <button class="tag-button">check</button>
+        <button class="tag-button">close</button>
+        <button class="tag-button">fire</button>
+        <button class="tag-button">water</button>
+        <button class="tag-button">element</button>
+        <button class="tag-button">person</button>
+        <button class="tag-button">disc</button>
+    </nav>
+
+    <main id="main">
+        <button class="icon" style="background-image: url('bear-paw.svg');" data-link="bear-paw.svg" data-size="800x800" data-tags="nature;animal;bear"></button>
+        <button class="icon" style="background-image: url('fire.svg');" data-link="fire.svg" data-size="256x256" data-tags="nature;element;fire;colorful"></button>
+        <button class="icon" style="background-image: url('tear-drop.svg');" data-link="tear-drop.svg" data-size="200x200" data-tags="nature;element;water;colorful"></button>
+        <button class="icon" style="background-image: url('check-mark.svg');" data-link="check-mark.svg" data-size="128x128" data-tags="symbol;check"></button>
+        <button class="icon" style="background-image: url('x-mark.svg');" data-link="x-mark.svg" data-size="128x128" data-tags="symbol;close"></button>
+        <button class="icon" style="background-image: url('x-mark-sharp.svg');" data-link="x-mark-sharp.svg" data-size="128x128" data-tags="symbol;close"></button>
+        <button class="icon" style="background-image: url('left-arrow.svg');" data-link="left-arrow.svg" data-size="128x128" data-tags="symbol;arrow"></button>
+        <button class="icon" style="background-image: url('person-silhouette.svg');" data-link="person-silhouette.svg" data-size="128x128" data-tags="person"></button>
+        <button class="icon" style="background-image: url('musical-note.svg');" data-link="musical-note.svg" data-size="128x128" data-tags="symbol;music"></button>
+        <button class="icon" style="background-image: url('vinyl-disk.svg');" data-link="vinyl-disk.svg" data-size="128x128" data-tags="symbol;music;disc"></button>
+    </main>
+
+    <div id="pop" class="hidden">
+        <div id="popup-content">
+            <div id="icon-container">
+                <img id="big-icon">
+            </div>
+            <div id="data-container">
+                <div id="data">
+                    <div id="metadata">
+                        <div id="icon-size" style="margin-bottom: 10px;"></div>
+                        <b style="margin-bottom: 10px;display: inline-block;">Tags:</b>
+                        <div id="icon-tags"></div>
+                    </div>
+                    <a id="download-link" download>DOWNLOAD</a>
+                </div>
+            </div>
+            <button id="close-button"></button>
+        </div>
+    </div>
+
+    <script>
+        const tags= document.getElementById('tags');
+
+        tags.children[0].classList.add('current-tag');
+        let currentFilter = tags.children[0];
+
+        document.getElementById('main').addEventListener('click',(event)=>{
+            if(event.target.classList.contains('icon')){
+                document.getElementById('pop').classList.add('show');
+                document.getElementById('big-icon').src=event.target.dataset.link;
+                document.getElementById('download-link').href=event.target.dataset.link;
+                document.getElementById('icon-size').innerHTML=`<b>Size:</b> ${event.target.dataset.size}`;
+                document.getElementById('icon-tags').innerHTML='';
+                const tags=event.target.dataset.tags.split(';');
+                tags.forEach(tag => {
+                    const tagButton = document.createElement('button');
+                    tagButton.classList.add('tag-button');
+                    tagButton.innerHTML=tag;
+                    document.getElementById('icon-tags').appendChild(tagButton);
+                });
+            }
+        });
+
+        document.getElementById('pop').addEventListener('click',(event)=>{
+            if(event.target===event.currentTarget){
+                document.getElementById('pop').classList.remove('show');
+            }
+        });
+
+        document.getElementById('close-button').addEventListener('click',(event)=>{
+            document.getElementById('pop').classList.remove('show');
+        });
+
+        document.addEventListener('keyup',(event)=>{
+            if(event.key==='Escape'){
+                document.getElementById('pop').classList.remove('show');
+            }
+        });
+
+        document.addEventListener('click',(event)=>{
+            if(event.target.classList.contains('tag-button') && currentFilter.innerHTML!==event.target.innerHTML){
+                currentFilter.classList.remove('current-tag');
+                if(event.target.parentElement===tags){
+                    currentFilter=event.target;
+                }else{
+                    for(let tag of tags.children){
+                        if(tag.innerHTML===event.target.innerHTML){
+                            currentFilter=tag;
+                            break;
+                        }
+                    }
+                }
+                currentFilter.classList.add('current-tag');
+
+                document.getElementById('pop').classList.remove('show');
+                const icons=document.getElementById('main').children;
+                for(let icon of icons){
+                    if(event.target.innerHTML==='all' || icon.dataset.tags.includes(event.target.innerHTML)){
+                        icon.classList.remove('hidden');
+                    }else{
+                        icon.classList.add('hidden');
+                    }
+                }
+            }
+        });
+    </script>
 </body>
 </html>

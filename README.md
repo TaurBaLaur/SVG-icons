@@ -1,8 +1,6 @@
 # SVG-icons
 
-I made these icons myself, as a hobby, you could say.
-
-Feel free to use these icons in your projects. :)
+[Take a look](https://taurbalaur.github.io/SVG-icons/)
 
 Sizes of svg icons:
 
@@ -11,6 +9,7 @@ Sizes of svg icons:
 - tear-drop.svg is 200x200
 - check-mark.svg is 128x128
 - x-mark.svg is 128x128
+- x-mark-sharp.svg is 128x128
 - left-arrow.svg is 128x128
 - person-silhouette.svg is 128x128
 - musical-note.svg is 128x128
