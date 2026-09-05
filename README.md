@@ -14,3 +14,4 @@ Sizes of svg icons:
 - person-silhouette.svg is 128x128
 - musical-note.svg is 128x128
 - vinyl-disk.svg is 128x128
+- mail.svg is 128x128
