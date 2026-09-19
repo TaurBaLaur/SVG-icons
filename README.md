@@ -2,7 +2,7 @@
 
 [Take a look](https://taurbalaur.github.io/SVG-icons/)
 
-Sizes of svg icons:
+Dimensions of svg icons:
 
 - bear-paw.svg is 800x800
 - fire.svg icon is 256x256
@@ -15,3 +15,7 @@ Sizes of svg icons:
 - musical-note.svg is 128x128
 - vinyl-disk.svg is 128x128
 - mail.svg is 128x128
+- man.svg is 200x200
+- man-smile.svg is 200x200
+- woman.svg is 200x200
+- woman-smile.svg is 200x200

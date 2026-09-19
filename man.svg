@@ -1,0 +1,47 @@
+<svg height="200" width="200" xmlns="http://www.w3.org/2000/svg" stroke="black" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path
+        d="
+        M 4 196
+        q 0 -32 16 -64
+        q 80 -16 160 0
+        q 16 32 16 64
+        "
+    />
+
+    <path
+        d="
+        M 52 100
+        q 15 56 48 64
+        q 33 -8 48 -64
+        q -48 -16 -96 0
+        "
+    fill="white"/>
+    
+    <line x1="66" y1="100" x2="64" y2="132"/>
+    <line x1="134" y1="100" x2="136" y2="132"/>
+
+    <path
+        d="
+        M 68 116
+        q 32 30 64 0
+        l 8 -64
+        a 40 31 0 0 0 -80 0
+        z
+        "
+    fill="white"/>
+
+    <path
+        d="
+        M 100 52
+        q -24 8 -28 14
+        l 4 -6
+        q -8 -8 -16 16
+        q 0 -16 -4 -24
+        a 40 40 0 0 1 88 0
+        q -4 8 -4 24
+        q -8 -24 -16 -16
+        l 4 6
+        q -4 -6 -28 -14
+        "
+    fill="black" stroke-opacity="0.5"/>
+</svg>
