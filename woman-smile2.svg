@@ -1,0 +1,54 @@
+<svg height="200" width="200" xmlns="http://www.w3.org/2000/svg" stroke="black" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path
+        d="
+        M 20 196
+        q 16 -32 16 -56
+        l 24 -2
+        q 0 26 40 58
+        q 40 -32 40 -58
+        l 24 2
+        q 0 24 16 56
+        "
+    />
+
+    <line x1="73" y1="116" x2="68" y2="148"/>
+    <line x1="127" y1="116" x2="132" y2="148"/>
+
+    <path
+        d="
+        M 60 68
+        a 40 64 0 0 0 80 0
+        a 40 48 0 0 0 -80 0
+        "
+    />
+
+    <path
+        d="
+        M 72 80
+        a 10 8 0 0 1 20 0
+        a 16 16 0 0 1 -20 0
+        m 36 0
+        a 10 8 0 0 1 20 0
+        a 16 16 0 0 1 -20 0
+        m -24 20
+        q 16 13 32 0
+        "
+    />
+
+    <path
+        d="
+        M 100 52
+        q -44 -32 -24 112
+        q -16 -18 -12 0
+        q -8 -8 -8 -16
+        l -4 16
+        q -8 -48 -8 -80
+        a 56 80 0 0 1 112 0        
+        q 0 32 -8 80
+        l -4 -16
+        q 0 8 -8 16
+        q 4 -18 -12 0
+        q 20 -80 -24 -112
+        "
+    fill="black" stroke-opacity="0.5"/>
+</svg>

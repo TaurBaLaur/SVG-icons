@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"  stroke="black" stroke-linejoin="round">
+    <path d="M 44 24 
+            q 16 20 0 40 
+            q -16 20 0 40 
+            l 40 0
+            q 16 -20 0 -40
+            q -16 -20 0 -40
+            z
+    " fill="#00BFFF"/>
+
+    <path d="M 44 24
+            q 16 20 0 40 
+            l 16 -8
+            l 8 -16
+            z
+    " fill="red"/>
+
+    <path d="M 44 64
+            q -16 20 0 40 
+            l 16 -16
+            l -8 -16
+            l 8 -16
+            z
+    " fill="green"/>
+
+    <path d="M 44 104
+            l 16 -16
+            l 8 8
+            l 0 -16
+            l 12 8
+            l 4 16
+            z
+    " fill="purple"/>
+
+    <path d="M 84 104
+            q 16 -20 0 -40
+            l -8 8
+            l -8 -12
+            l -16 12
+            l 8 16
+            l 8 8
+            l 0 -16
+            l 12 8
+            z
+    " fill="yellow"/>
+</svg>
