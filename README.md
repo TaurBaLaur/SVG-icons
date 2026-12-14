@@ -25,3 +25,5 @@ Dimensions of svg icons:
 - woman-smile3.svg is 200x200
 - pattern.svg is 128x128
 - vase.svg is 128x128
+- flower.svg is 128x128
+- vase-with-flowers.svg is 128x128
