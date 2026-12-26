@@ -27,3 +27,4 @@ Dimensions of svg icons:
 - vase.svg is 128x128
 - flower.svg is 128x128
 - vase-with-flowers.svg is 128x128
+- top-hat.svg is 128x128

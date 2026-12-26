@@ -1,0 +1,13 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg" fill="rebeccapurple" stroke="black">
+    <g transform="rotate(-15,64,64)">
+        <ellipse cx="64" cy="74" rx="24" ry="12"/>
+        <path d="
+            M 48 74
+            A 16 8 0 0 0 80 74
+            v -24
+            h -32
+            Z
+        "/>
+        <ellipse cx="64" cy="50" rx="16" ry="8"/>
+    </g>
+</svg>
